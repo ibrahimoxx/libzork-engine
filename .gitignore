@@ -1,0 +1,17 @@
+build/
+CMakeUserPresets.json
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.a
+*.pdb
+.vscode/
+.vs/
+*.html
+synonyms.yml
+story.yml
+scripts/
+extract_pdf.py
+generate_headers.py
